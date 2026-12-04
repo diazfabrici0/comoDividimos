@@ -55,7 +55,7 @@ export default function App() {
     <div className="min-h-screen bg-slate-50 text-slate-800 py-8 px-4">
       <div className="max-w-4xl mx-auto space-y-6">
         <header className="flex justify-between items-center border-b border-slate-200 pb-4">
-          <h1 className="text-2xl font-bold text-slate-900">Cuentas Claras</h1>
+          <h1 className="text-2xl font-bold text-slate-900">Dividamos</h1>
           <button
             onClick={() => { setParticipantes([]); setExpensas([]); }}
             className="text-sm text-red-600 hover:underline"
