@@ -43,7 +43,7 @@ export default function GestorParticipantes({ participantes, agregarParticipante
                         >
                             {persona}
                             <button 
-                                onClick={() => eliminarParticipante=(persona)}
+                                onClick={() => eliminarParticipante(persona)}
                                 className="text-indigo-400 hover:text-indigo-800 cursor-pointer"
                                 title={`Quitar a ${persona}`}
                             >
