@@ -1,13 +1,13 @@
 import  { Trash2, Receipt } from 'lucide-react';
 
-export default function ListaExpensas ({ expensas, onRemove }) {
+export default function ListaExpensas ({ expensas, eliminarExpensa }) {
     if (expensas.length === 0) return null;
 
     return (
         <section className='bg-white rounded-xl shadow-sm border border-slate-200 p-5 space-y-3'>
             <div className='flex items-center gap-2 text-slate-800 font-semibold'>
-                <Receipt className />
-                <h2 className='w-4 h-4 text-slate-500'>
+                <Receipt className="w-4 h-4 text-slate-500" />
+                <h2>
                     Historial de gastos ({ expensas.length })
                 </h2>
             </div>
@@ -28,7 +28,7 @@ export default function ListaExpensas ({ expensas, onRemove }) {
                                 ${item.monto.toLocaleString('es-AR')}
                             </span>
                             <button
-                                onClick={() => onRemove(item.id)}
+                                onClick={() => eliminarExpensa(item.id)}
                                 className='text-slate-400 hover:text-red-600 transition-colors cursor-pointer'
                                 title='Eliminar gasto'
                             >
