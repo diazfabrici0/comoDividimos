@@ -4,6 +4,7 @@ import FormularioExpensas from './components/FormularioExpensas';
 import ListaExpensas from './components/ListaExpensas';
 import ResumenLiquidacion from './components/ResumenLiquidacion';
 import { calcularDeuda } from './utils/calcularDeuda';
+import logo from './assets/logo.png';
 
 export default function App() {
   // 1. Estado de participantes: array de strings ["Juan", "Sofi"]
@@ -55,6 +56,7 @@ export default function App() {
     <div className="min-h-screen bg-slate-50 text-slate-800 py-8 px-4">
       <div className="max-w-4xl mx-auto space-y-6">
         <header className="flex justify-between items-center border-b border-slate-200 pb-4">
+          <img src={logo} alt="Logo Cuentas Claras" className="w-10 h-10 object-contain" />
           <h1 className="text-2xl font-bold text-slate-900">Dividamos</h1>
           <button
             onClick={() => { setParticipantes([]); setExpensas([]); }}

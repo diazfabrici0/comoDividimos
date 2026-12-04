@@ -27,7 +27,7 @@ export default function GestorParticipantes({ participantes, agregarParticipante
                 />
                 <button
                     type="submit"
-                    className="inline-flex items-center gap-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1.5 bg-[#69a65d] hover:bg-indigo-700 text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors cursor-pointer"
                 >
                     <UserPlus className="w-4 h-4" />
                     Agregar
@@ -39,12 +39,12 @@ export default function GestorParticipantes({ participantes, agregarParticipante
                     {participantes.map((persona) => (
                         <span 
                             key={persona}
-                            className="inline-flex items-center gap-1.5 bg-indigo-50 text-indigo-700 border border-indigo-100 px-3 py-1 rounded-full text-sm font-medium"
+                            className="inline-flex items-center gap-1.5 bg-[#cee3f8] text-[#064789] border border-indigo-100 px-3 py-1 rounded-full text-sm font-medium"
                         >
                             {persona}
                             <button 
                                 onClick={() => eliminarParticipante(persona)}
-                                className="text-indigo-400 hover:text-indigo-800 cursor-pointer"
+                                className="text-[#064789] hover:text-[#033669] cursor-pointer"
                                 title={`Quitar a ${persona}`}
                             >
                                 <X className="w-3.5 h-3.5" />

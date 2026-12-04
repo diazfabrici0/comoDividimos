@@ -31,7 +31,7 @@ export default function ResumenLiquidacion({ total, porPersona, resumenes }) {
                 </div>
                 <div className="bg-slate-50 rounded-lg p-3 border border-slate-100">
                     <p className="text-xs text-slate-500">Por cabeza</p>
-                    <p className="text-lg font-bold text-indigo-600 tabular-nums">
+                    <p className="text-lg font-bold text-emerald-600 tabular-nums">
                         ${Math.round(porPersona).toLocaleString('es-AR')}
                     </p>
                 </div>
@@ -62,7 +62,7 @@ export default function ResumenLiquidacion({ total, porPersona, resumenes }) {
 
                     <button
                         onClick={handleCopy}
-                        className="w-full inline-flex justify-center items-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium py-2.5 rounded-lg transition-colors cursor-pointer"
+                        className="w-full inline-flex justify-center items-center gap-2 bg-[#69a65d] hover:bg-[#156b04] text-white text-sm font-medium py-2.5 rounded-lg transition-colors cursor-pointer"
                     >
                         {copiado ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
                         {copiado ? '¡Resumen copiado!' : 'Copiar para WhatsApp'}
